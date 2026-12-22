@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЖИ білім беруде: қолдану нұсқаулығы</title>
+<meta name="description" content="Медицина студенттері мен оқытушыларына арналған жасанды интеллектіні тиімді әрі қауіпсіз пайдалану нұсқаулығы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Fira+Sans+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101b4b;--blue:#2f47e8;--ice:#e8ecff;--foil:#cfd6e6;--pink:#ff7da8;--sun:#ffd23f;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 "Golos Text",system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+h1,h2,.big{font-family:"Fira Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:.95}
+h2{font-size:clamp(2.6rem,8vw,4.6rem);text-wrap:balance}
+h3{font-size:1.15rem;line-height:1.35}
+a{color:var(--blue)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+/* hero */
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;padding:56px 0 64px;align-items:center}
+h1{font-size:clamp(3.6rem,11vw,7.4rem)}
+.hero p{max-width:34em;margin-top:22px;font-size:1.1rem}
+.blister{background:var(--foil);border-radius:22px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px;color:var(--ink)}
+.blister p{grid-column:1/-1;margin:0;font-size:.95rem;font-weight:500}
+.pill{display:grid;place-items:center;text-align:center;min-height:84px;padding:10px 16px;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:700;line-height:1.2;background:linear-gradient(90deg,#fff 50%,var(--pink) 50%);box-shadow:inset 0 -7px 0 rgba(16,27,75,.16),0 0 0 6px #e4e8f2}
+.pill:nth-child(3n){background:linear-gradient(90deg,var(--sun) 50%,#fff 50%)}
+.pill:active{transform:scale(.95);box-shadow:inset 0 5px 0 rgba(16,27,75,.2),0 0 0 6px #e4e8f2}
+/* sections */
+section{padding:76px 0}
+.lead{max-width:40em;margin-top:18px;font-size:1.1rem}
+.act{background:var(--ice)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.two>div{border-top:6px solid var(--blue);padding-top:16px}
+.two>div+div{border-color:var(--pink)}
+.two li{margin:8px 0}
+.two ul{padding-left:20px;margin-top:8px}
+.bar0{position:sticky;top:0;z-index:5;background:var(--ink);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.bar0::-webkit-scrollbar{display:none}
+.bar0 a{display:inline-block;color:#fff;text-decoration:none;font-weight:500;padding:14px 16px 14px 0;margin-right:10px}
+.bar0 a[aria-current]{color:var(--sun)}
+.plan{list-style:none;padding:0;margin-top:30px}
+.plan label{display:grid;grid-template-columns:34px 92px 1fr;gap:6px;padding:16px 0;border-top:2px solid rgba(16,27,75,.25);cursor:pointer;align-items:start}
+.plan input{width:24px;height:24px;accent-color:var(--ink);margin:2px 0}
+.plan input:checked~span{opacity:.6;text-decoration:line-through}
+.plan b{white-space:nowrap}
+.gen{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin-top:30px}
+.gen label{display:grid;gap:6px;font-weight:700;align-content:start}
+.gen input,.gen select{font:inherit;color:inherit;font-weight:400;width:100%;min-height:50px;border:2px solid var(--ink);border-radius:8px;padding:10px 12px;background:#fff}
+.gen .prompt{grid-column:1/-1;font-size:1.08rem}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;margin-top:32px}
+.gloss dt{font-weight:700;font-size:1.12rem}
+/* tabs */
+.tabs{display:flex;gap:10px;margin:30px 0 8px;flex-wrap:wrap}
+.tabs button{border:2px solid var(--ink);background:#fff;border-radius:99px;padding:10px 22px;font-weight:700}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.use{display:grid;grid-template-columns:1fr 1.4fr;gap:8px 36px;padding:24px 0;border-bottom:2px solid var(--ice)}
+.use>div>p{margin-top:4px}
+.prompt{background:var(--ice);border-radius:4px 20px 20px 20px;padding:16px 18px}
+.copy{border:0;background:none;color:var(--blue);font-weight:700;padding:8px 0 0;text-decoration:underline;text-underline-offset:4px;min-height:40px}
+/* dose */
+.dose{background:var(--sun)}
+.dosebox{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;margin-top:34px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--ink);height:44px}
+.ends{display:flex;justify-content:space-between;font-size:.92rem;gap:20px}
+.capsule{height:92px;border:4px solid var(--ink);border-radius:99px;overflow:hidden;display:flex;background:#fff}
+.capsule i{display:block;background:var(--blue);transition:width .3s}
+.big{font-size:clamp(2.2rem,5vw,3.2rem)}
+#doseTxt{margin-top:10px;min-height:8em}
+/* chart */
+.chart{margin-top:22px;border-left:3px solid var(--ink);margin-left:26%;padding:12px 0;position:relative}
+.bar{height:56px;margin:14px 0;position:relative}
+.bar i{position:absolute;top:0;bottom:0;left:0;background:var(--blue);transition:width .5s,left .5s,background .3s;border-radius:0 8px 8px 0}
+.bar.neg i{background:var(--pink);border-radius:8px 0 0 8px}
+.bar b{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:1.15rem;transition:left .5s}
+.key{display:grid;gap:14px;margin-top:20px;grid-template-columns:1fr 1fr}
+.barname{font-weight:500;margin-left:12px}
+.note{font-size:.95rem;max-width:46em;margin-top:18px}
+/* side effects */
+details{border-bottom:2px solid var(--foil);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.2rem;padding:14px 40px 14px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:4px;font-size:2rem;font-weight:400;color:var(--blue)}
+details[open] summary::after{content:"−"}
+details p{max-width:44em;padding-bottom:12px}
+/* contra */
+.contra{background:var(--ink);color:#fff}
+.contra ul{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.contra li{padding:18px 0 18px 46px;border-top:1px solid #4a5690;position:relative}
+.contra li::before{content:"";position:absolute;left:0;top:23px;width:26px;height:26px;border:4px solid var(--pink);border-radius:50%;background:linear-gradient(45deg,transparent 42%,var(--pink) 42% 58%,transparent 58%)}
+.contra a{color:var(--sun)}
+/* steps */
+.steps{list-style:none;padding:0;margin-top:34px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:84px 1fr;padding:18px 0;border-top:2px solid var(--ice);align-items:start}
+.steps li::before{content:counter(s);font:800 4rem/.85 "Fira Sans Extra Condensed",sans-serif;color:var(--blue)}
+.law dl{margin-top:30px;display:grid;grid-template-columns:240px 1fr;gap:20px 32px}
+.law dt{font-weight:700}
+.src li{margin:10px 0}
+.src ol,.src ul{padding-left:22px;margin-top:20px;overflow-wrap:anywhere}
+footer{background:var(--foil);padding:32px 0;font-size:.95rem}
+@media(max-width:760px){
+.gen,.gloss{grid-template-columns:1fr}.plan label{grid-template-columns:34px 1fr}.plan label span{grid-column:2}
+.hero .wrap,.two,.use,.dosebox,.contra ul{grid-template-columns:1fr}
+.hero .wrap{padding:36px 0 44px;gap:32px}.two,.dosebox{gap:28px}
+section{padding:54px 0}.law dl{grid-template-columns:1fr;gap:4px}.law dd{margin-bottom:18px}
+.steps li{grid-template-columns:56px 1fr}
+.blister{padding:18px;gap:18px}.pill{font-size:.95rem;padding:10px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div><h1>ЖИ білім беруде: қолдану нұсқаулығы</h1>
+<p>Жасанды интеллект дәріге ұқсайды: дұрыс мөлшерде көмектеседі, бақылаусыз қолданса зиян келтіреді. Бұл нұсқаулық медицина студенттері мен оқытушыларына арналған.</p></div>
+<nav class="blister" aria-label="Бөлімдер"><p>Керек бөлімді басыңыз</p>
+<a class="pill" href="#use">Қолдану жолдары</a><a class="pill" href="#dose">Мөлшері</a><a class="pill" href="#proof">Дәлелдер</a><a class="pill" href="#side">Жанама әсерлері</a><a class="pill" href="#contra">Болмайтын жағдайлар</a><a class="pill" href="#steps">Қабылдау тәртібі</a><a class="pill" href="#week">7 күндік курс</a><a class="pill" href="#decl">ЖИ мәлімдемесі</a></nav>
+</div></header>
+<nav class="bar0" aria-label="Жылдам өту"><div class="wrap"><a href="#use">Қолдану</a><a href="#lib">Пәндер</a><a href="#dose">Мөлшері</a><a href="#proof">Дәлелдер</a><a href="#side">Қауіптер</a><a href="#steps">Тәртібі</a><a href="#week">7 күн</a><a href="#decl">Мәлімдеме</a><a href="#terms">Терминдер</a></div></nav>
+<main>
+<section class="act"><div class="wrap"><h2>Қалай әсер етеді</h2>
+<p class="lead">ChatGPT, Claude, Gemini сияқты құралдар – үлкен тілдік модельдер. Олар сұрағыңызға сәйкес келетін мәтінді ықтималдыққа сүйеніп құрастырады. Сондықтан жауап сенімді естілсе де, қате болуы мүмкін.</p>
+<div class="two"><div><h3>Жақсы істейтіні</h3><ul><li>Күрделі ұғымды қарапайым тілмен түсіндіру</li><li>Сұрақ, тест және клиникалық жағдай құрастыру</li><li>Мәтінді ықшамдау, аудару, құрылымдау</li><li>Диалог арқылы жаттықтыру</li></ul></div>
+<div><h3>Сенуге болмайтыны</h3><ul><li>Дәрі мөлшері мен зертханалық нормалар</li><li>Мақалаға сілтемелер мен авторлар</li><li>Соңғы жаңартылған клиникалық хаттамалар</li><li>Нақты науқасқа қатысты шешім</li></ul></div></div></div></section>
+
+<section id="use"><div class="wrap"><h2>Қолдану жолдары</h2>
+<p class="lead">Рөліңізді таңдаңыз. Әр мысалды көшіріп, өз тақырыбыңызға бейімдей аласыз.</p>
+<div class="tabs"><button data-r="s" aria-pressed="true">Студентпін</button><button data-r="t" aria-pressed="false">Оқытушымын</button></div>
+<div id="uses" aria-live="polite"></div></div></section>
+
+<section id="lib" class="act"><div class="wrap"><h2>Пән бойынша сұраныстар</h2>
+<p class="lead">Пәнді таңдаңыз: ЖИ-ге не сұрауға болатынын және нені міндетті түрде тексеру керегін көресіз.</p>
+<div class="tabs" id="subj"></div><div id="libout" aria-live="polite"></div></div></section>
+
+<section id="dose" class="dose"><div class="wrap"><h2>Мөлшері</h2>
+<p class="lead">Тапсырманың қанша бөлігін ЖИ-ге бересіз? Сырғытпаны жылжытып, оқуға әсерін көріңіз.</p>
+<div class="dosebox"><div><div class="capsule" aria-hidden="true"><i id="cap"></i></div>
+<input id="rng" type="range" min="0" max="4" value="1" aria-label="ЖИ-ге берілетін үлес"><div class="ends"><span>Бәрін өзім істеймін</span><span>Бәрін ЖИ істейді</span></div></div>
+<div aria-live="polite"><div class="big" id="doseT"></div><p id="doseTxt"></p></div></div></div></section>
+
+<section id="proof"><div class="wrap"><h2>Жаттығуда көмектеседі, емтиханда ше?</h2>
+<p class="lead">Түркияда мыңға жуық мектеп оқушысы математиканы үш түрлі жолмен жаттықты: ЖИ-сіз, кәдімгі чатпен және дайын жауап бермейтін ЖИ-тәлімгермен. Сандар ЖИ-сіз топпен салыстырылған.</p>
+<div class="tabs"><button data-c="p" aria-pressed="true">Жаттығу кезінде</button><button data-c="e" aria-pressed="false">ЖИ-сіз емтиханда</button></div>
+<div class="chart"><div class="barname">Кәдімгі чат</div><div class="bar" id="b1"><i></i><b></b></div><div class="barname">ЖИ-тәлімгер</div><div class="bar" id="b2"><i></i><b></b></div></div>
+<p class="lead" id="ctext" aria-live="polite"></p>
+<p class="note">Дереккөз: Bastani және т.б., PNAS, 2025. Зерттеу математика бойынша жүргізілген, сондықтан медициналық білімге тікелей көшіруге болмайды, бірақ қағидасы маңызды.</p>
+<p class="note">Гарвардтағы басқа тәжірибеде (физика курсы, 194 студент) педагогикалық қағидаларға сай арнайы жасалған ЖИ-тәлімгермен оқығандар аз уақытта көбірек меңгерген (Kestin және т.б., Scientific Reports, 2025). Екі зерттеудің ортақ ойы: нәтижені құралдың өзі емес, оны қолдану тәсілі анықтайды.</p>
+</div></section>
+
+<section id="side" class="act"><div class="wrap"><h2>Жанама әсерлері</h2><p class="lead">Әрқайсысын ашып, алдын алу жолын оқыңыз.</p><div style="margin-top:24px">
+<details open><summary>Ойдан шығарылған дерек</summary><p>Модель жоқ мақаланы, қате мөлшерді немесе жалған статистиканы сенімді түрде ұсына алады. <b>Алдын алу:</b> әр санды, дәрі атауын және сілтемені түпнұсқа көзден тексеріңіз.</p></details>
+<details><summary>Машинаға соқыр сену</summary><p>Адам өз білімі күмән тудырса да, жүйенің жауабын қабылдай салады. ДДСҰ мұны денсаулық сақтаудағы қауіптердің бірі ретінде атайды. <b>Алдын алу:</b> алдымен өз жауабыңызды жазыңыз, содан кейін ғана ЖИ-мен салыстырыңыз.</p></details>
+<details><summary>Дағдының әлсіреуі</summary><p>Анамнез жинау, дифференциалды диагноз қою сияқты дағдылар жаттықпаса жоғалады. <b>Алдын алу:</b> ЖИ-ден жауап емес, сұрақ сұраңыз. Аптасына кемінде бір жағдайды құралсыз шешіңіз.</p></details>
+<details><summary>Құпия деректің таралуы</summary><p>Чатқа енгізілген мәлімет сыртқы серверге жіберіледі. <b>Алдын алу:</b> науқастың аты-жөнін, ЖСН-ін, суретін, ауру тарихын енгізбеңіз. Ойдан құрастырылған жағдай қолданыңыз.</p></details>
+<details><summary>Біржақтылық</summary><p>Модель үйренген деректер барлық халықты бірдей қамтымайды, сондықтан қазақстандық жағдайға сай келмейтін кеңес беруі мүмкін. <b>Алдын алу:</b> жауапты ұлттық клиникалық хаттамамен салыстырыңыз.</p></details>
+</div></div></section>
+
+<section id="contra" class="contra"><div class="wrap"><h2>Болмайтын жағдайлар</h2><ul>
+<li>Нақты науқасқа диагноз қою немесе ем тағайындау</li><li>Науқастың жеке деректерін ашық чатқа енгізу</li>
+<li>Дәрі мөлшерін тексермей қолдану</li><li>ЖИ жазған жұмысты өз еңбегім деп тапсыру</li>
+<li>Оқылмаған мақаланы дереккөз ретінде көрсету</li><li>Студент бағасын толығымен ЖИ-ге сеніп тапсыру</li></ul>
+<p style="margin-top:28px;max-width:44em">Өзіңізде немесе жақыныңызда қауіпті белгілер болса, чатқа емес, <a href="tel:103">103 нөміріне</a> жүгініңіз.</p></div></section>
+
+<section id="steps"><div class="wrap"><h2>Қабылдау тәртібі</h2><ol class="steps">
+<li><div><h3>Өзіңіз ойланыңыз</h3><p>Сұраққа алдымен өз болжамыңызды жазыңыз, тіпті толық болмаса да.</p></div></li>
+<li><div><h3>Нақты сұраңыз</h3><p>Рөліңізді, деңгейіңізді, мақсатыңызды және жауап пішімін көрсетіңіз.</p></div></li>
+<li><div><h3>Салыстырыңыз</h3><p>Өз жауабыңыз бен ЖИ жауабының айырмасын табыңыз. Оқу дәл осы жерде жүреді.</p></div></li>
+<li><div><h3>Тексеріңіз</h3><p>Фактілерді оқулықтан, PubMed-тен немесе клиникалық хаттамадан қараңыз.</p></div></li>
+<li><div><h3>Ашық айтыңыз</h3><p>Қай құралды не үшін қолданғаныңызды жұмысыңызда көрсетіңіз.</p></div></li></ol></div></section>
+
+<section id="week" class="dose"><div class="wrap"><h2>7 күндік курс</h2>
+<p class="lead">Күніне 15 минут. Орындағаныңызды белгілеңіз, белгі осы браузерде сақталады.</p>
+<ol class="plan" id="plan"></ol><p class="big" id="planN" style="margin-top:22px" aria-live="polite"></p></div></section>
+
+<section id="decl"><div class="wrap"><h2>ЖИ қолдану мәлімдемесі</h2>
+<p class="lead">Реферат, презентация немесе ғылыми жұмыстың соңына қосатын мәтін. Өрістерді шынайы толтырыңыз.</p>
+<div class="gen"><label>Құрал атауы<input id="dTool" maxlength="80" placeholder="Мысалы: ChatGPT"></label><label>Қолданған күні<input id="dDate" type="date"></label>
+<label>Не үшін қолдандым<select id="dFor"><option>тақырып бойынша идея жинау</option><option>жұмыс құрылымын жоспарлау</option><option>тілдік қателерді түзету</option><option>мәтінді аудару</option><option>өзін-өзі тексеру сұрақтарын құрастыру</option></select></label>
+<label>Қалай тексердім<select id="dChk"><option>фактілерді оқулықпен салыстырдым</option><option>дереккөздерді PubMed арқылы тексердім</option><option>клиникалық хаттамамен салыстырдым</option><option>мәтінді толық оқып, өзім түзеттім</option></select></label>
+<div class="prompt" id="dOut" aria-live="polite"></div></div><button class="copy" id="dCopy">Мәлімдемені көшіру</button></div></section>
+
+<section class="law act"><div class="wrap"><h2>Заң мен этика</h2><dl>
+<dt>Қазақстан заңы</dt><dd>«Жасанды интеллект туралы» заң 2025 жылғы қарашада қабылданып, 60 күннен кейін күшіне енді. Ол адам құқығының басымдығын, ашықтықты, жауапкершілікті және деректерді қорғауды бекітеді.</dd>
+<dt>Орта білім</dt><dd>2026 жылғы мамырда Президент орта білім беру жүйесіне ЖИ ендіру туралы Жарлыққа қол қойды. Құжатта ЖИ педагогті алмастырмайтын қосымша құрал ретінде қарастырылады.</dd>
+<dt>ЮНЕСКО</dt><dd>Сыныпта генеративті ЖИ қолдануға 13 жастан бастап шек қоюды және деректердің құпиялығын қорғауды ұсынады.</dd>
+<dt>ДДСҰ</dt><dd>Денсаулық саласындағы ірі модельдер туралы 40-тан астам ұсыным жариялаған. Медициналық білім беру – қолданудың бес бағытының бірі.</dd></dl>
+<p class="note">Оқу орныңыздың ішкі ережесі бұдан қатаңырақ болуы мүмкін. Алдымен соны нақтылаңыз.</p></div></section>
+
+<section id="terms"><div class="wrap"><h2>Терминдер</h2><dl class="gloss">
+<div><dt>Сұраныс (prompt)</dt><dd>ЖИ-ге жазатын тапсырмаңыз. Неғұрлым нақты болса, жауап та соғұрлым пайдалы.</dd></div>
+<div><dt>Галлюцинация</dt><dd>Модельдің ойдан шығарған, бірақ сенімді естілетін мәліметі.</dd></div>
+<div><dt>Үлкен тілдік модель (LLM)</dt><dd>Көп мәтіннен үйреніп, жаңа мәтін құрастыратын жүйе.</dd></div>
+<div><dt>Автоматтандыруға бейімділік</dt><dd>Адамның өз ойынан гөрі машина жауабына көбірек сенуі.</dd></div>
+<div><dt>Анонимдеу</dt><dd>Адамды тануға мүмкіндік беретін деректерді алып тастау. Аты-жөнін өшіру әрдайым жеткіліксіз.</dd></div>
+<div><dt>Дәлелді медицина</dt><dd>Шешімді сапалы зерттеуге, дәрігер тәжірибесіне және науқас қалауына сүйеніп қабылдау.</dd></div></dl></div></section>
+
+<section class="src"><div class="wrap"><h2>Тексеруге арналған көздер</h2><ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a>: мақаланың шынымен бар-жоғын тексеру</li>
+<li><a href="https://www.cochranelibrary.com/">Cochrane Library</a>: жүйелі шолулар</li>
+<li><a href="https://www.who.int/publications">ДДСҰ жарияланымдары</a>: халықаралық нұсқаулықтар</li>
+<li><a href="https://nrchd.kz/">С. Қайырбекова атындағы Денсаулық сақтауды дамыту ұлттық ғылыми орталығы</a>: Қазақстанның клиникалық хаттамалары</li></ul>
+<h3 style="margin-top:36px">Пайдаланылған әдебиет</h3><ol>
+<li>Bastani H. et al. <a href="https://doi.org/10.1073/pnas.2422633122">Generative AI without guardrails can harm learning</a>. PNAS, 2025.</li>
+<li>Kestin G. et al. <a href="https://doi.org/10.1038/s41598-025-97652-6">AI tutoring outperforms in-class active learning</a>. Scientific Reports, 2025.</li>
+<li>WHO. <a href="https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models">AI ethics and governance guidance for large multi-modal models</a>, 2024.</li>
+<li>UNESCO. <a href="https://doi.org/10.54675/EWZM9535">Guidance for generative AI in education and research</a>, 2023.</li>
+<li>ҚР ЖИ және цифрлық даму министрлігі. <a href="https://www.gov.kz/memleket/entities/maidd/press/news/details/1143060?lang=kk">«Жасанды интеллект туралы» заң күшіне енді</a>.</li>
+<li>ҚР Оқу-ағарту министрлігі. <a href="https://www.gov.kz/memleket/entities/edu/press/news/details/1218346?lang=kk">Орта білім беру жүйесіне ЖИ ендіру жөніндегі шаралар туралы</a>, 2026.</li></ol></div></section>
+</main>
+<footer><div class="wrap">Бұл сайт оқу мақсатында жасалған және дәрігер кеңесін алмастырмайды.</div></footer>
+<script>
+const U={s:[
+["Ұғымды түсіну","Күрделі механизмді қабат-қабат ашады.","Мен медицина факультетінің 2-курс студентімін. Ренин-ангиотензин-альдостерон жүйесін алдымен күнделікті өмірден ұқсастықпен, кейін физиология тілінде түсіндір. Соңында түсінгенімді тексеретін 3 сұрақ қой, бірақ жауабын бірден айтпа."],
+["Сұрақ арқылы үйрену","Дайын жауап орнына ойлануға мәжбүрлейді.","Маған темір тапшылығы анемиясы бойынша тәлімгер бол. Бір уақытта бір ғана сұрақ қой. Қателессем, жауапты айтпай, бағыт бер. Он сұрақтан кейін әлсіз тұсымды қорытындыла."],
+["Виртуалды науқас","Анамнез жинауды қауіпсіз жаттықтырады.","Сен ойдан шығарылған, кеудесі ауыратын 54 жастағы науқассың. Мен анамнез жинаймын. Тек сұрағаныма ғана жауап бер, диагнозды айтпа. «Аяқтадым» дегенімде қай маңызды сұрақты қалдырғанымды айт."],
+["Емтиханға дайындық","Конспектіден өзін-өзі тексеретін сұрақ жасайды.","Төмендегі конспект бойынша 10 тест сұрағын құрастыр: әрқайсысында 5 нұсқа, 1 дұрыс жауап. Тек конспектідегі мәліметке сүйен. Жауаптары мен түсіндірмесін ең соңында бөлек бер. Конспект: …"]],
+t:[
+["Клиникалық жағдай құрастыру","Бір тақырыпқа бірнеше деңгейлі жағдай береді.","4-курс студенттеріне пневмония бойынша ойдан шығарылған 3 клиникалық жағдай жаз: жеңіл, орташа, күрделі. Әрқайсысына 4 талқылау сұрағын және оқытушыға арналған жауап кілтін қос. Мен тексеруім керек фактілерді бөлек тізімде."],
+["Сабақ жоспары","Белсенді әдістерді тез жоспарлайды.","90 минуттық «Қант диабетінің 2-типі» сабағына жоспар жаса. 15 минуттан артық дәріс болмасын. Топтық жұмыс, қысқа тексеру және рефлексия қос. Нәтижені кесте түрінде бер."],
+["Бағалау критерийі","Айқын рубрика жобасын береді.","Студенттің анамнез жинау дағдысын бағалайтын рубрика жаса: 5 критерий, 4 деңгей. Әр деңгейді бақыланатын әрекетпен сипатта. Жалпы сөз қолданба."],
+["ЖИ-ге төзімді тапсырма","Көшіруді емес, ойлауды талап етеді.","Мына тапсырманы қайта құрастыр: студент ЖИ жауабын алып, ондағы қателерді тауып, дереккөзбен дәлелдеп түзетуі керек. Бағалау критерийін де ұсын. Тапсырма: …"]]};
+const $=s=>document.querySelector(s),box=$("#uses");
+function press(sel,b){document.querySelectorAll(sel).forEach(x=>x.setAttribute("aria-pressed",x===b))}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
+function uses(r){box.innerHTML="";U[r].forEach(([h,d,p])=>{const e=document.createElement("div");e.className="use";e.innerHTML=`<div><h3>${h}</h3><p>${d}</p></div><div><div class="prompt">${p}</div><button class="copy">Мысалды көшіру</button></div>`;
+const b=e.querySelector("button");b.onclick=async()=>{b.textContent=await copyText(p)?"Көшірілді":"Көшірілмеді, мәтінді қолмен белгілеңіз";setTimeout(()=>b.textContent="Мысалды көшіру",2000)};box.append(e)})}
+document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{press("[data-r]",b);uses(b.dataset.r)});uses("s");
+const LB=[
+["Анатомия","Бұлшықеттерді топтап, есте сақтау тәсілін сұраңыз.","Иық белдеуінің бұлшықеттері бойынша мені тексер. Бір бұлшықеттің атын айт, мен бекитін жерін, қызметін және нервтенуін жазамын. Кейін қателерімді көрсет.","Латынша атауларды және нервтенуді атласпен салыстырыңыз. ЖИ салған анатомиялық суреттерге сенбеңіз."],
+["Физиология","Себеп-салдар тізбегін құруға қолайлы.","Қан жоғалтқанда ағзада болатын өзгерістерді себеп-салдар тізбегі ретінде түсіндір. Әр қадамнан кейін маған «әрі қарай не болады?» деп сұрақ қой.","Қалыпты көрсеткіштердің сандарын оқулықтан қараңыз."],
+["Фармакология","Дәрі топтарын салыстыруға көмектеседі.","ААФ тежегіштері мен ангиотензин рецепторларының блокаторларын әсер ету механизмі, негізгі жанама әсері және қарсы көрсетілімі бойынша кестеде салыстыр. Мөлшерін жазба.","Мөлшерді, өзара әрекеттесуді және қарсы көрсетілімді ресми нұсқаулықтан ғана алыңыз."],
+["Патология","Ауру дамуын кезеңмен көрсетеді.","Атеросклероз дамуының кезеңдерін ретімен сұрақ қою арқылы өзіме айтқызып шығар. Қателессем, бағыт бер.","Микроскопиялық суретті ЖИ сипаттамасынан емес, атластан үйреніңіз."],
+["Ішкі аурулар","Дифференциалды диагноз қисынын жаттықтырады.","Ойдан шығарылған ентігуі бар науқасты сипатта. Мен 5 ықтимал диагноз жазамын. Содан кейін қайсысын қалдырып кеткенімді және қайсысы қауіпті екенін айт.","Диагностика мен емді қолданыстағы клиникалық хаттамамен салыстырыңыз."],
+["Мейіргер ісі","Қарым-қатынас пен күтім жоспарын жаттықтырады.","Сен операция алдында қорқып тұрған ойдан шығарылған науқассың. Мен сені тыныштандырып, дайындықты түсіндіремін. Соңында сөзімнің түсініктілігін бағала.","Процедура тәртібін оқу орныңыздың немесе клиниканың ережесінен қараңыз."]];
+const sj=$("#subj");LB.forEach((l,i)=>{const b=document.createElement("button");b.textContent=l[0];b.dataset.l=i;b.onclick=()=>lib(i);sj.append(b)});
+function wireCopy(b,get,label){b.onclick=async()=>{b.textContent=await copyText(get())?"Көшірілді":"Көшірілмеді, мәтінді қолмен белгілеңіз";setTimeout(()=>b.textContent=label,2000)}}
+function lib(i){press("[data-l]",sj.children[i]);const l=LB[i];$("#libout").innerHTML=`<div class="use" style="border:0"><div><h3>${l[1]}</h3><p style="margin-top:12px"><b>Міндетті тексеру:</b> ${l[3]}</p></div><div><div class="prompt" style="background:#fff">${l[2]}</div><button class="copy">Мысалды көшіру</button></div></div>`;wireCopy($("#libout button"),()=>l[2],"Мысалды көшіру")}lib(0);
+const P=["Бір тақырыпты ЖИ-ге түсіндіртіп, оқулықпен салыстырыңыз. Айырмасын жазыңыз.","Сол тақырып бойынша ЖИ-ге тек сұрақ қойғызыңыз. Дайын жауап сұрамаңыз.","Ойдан шығарылған виртуалды науқаспен анамнез жинаңыз.","ЖИ-ден 3 дереккөз сұрап, әрқайсысын PubMed-тен іздеңіз. Нешеуі шынымен бар?","Өз конспектіңізді тексертіңіз. ЖИ ескертулерінің қайсысы қате екенін табыңыз.","Бір клиникалық жағдайды ЖИ-сіз толық шешіңіз, содан кейін ғана салыстырыңыз.","Өз ережеңізді жазыңыз: ЖИ-ді не үшін қолданасыз, не үшін қолданбайсыз."];
+let pd=[];try{pd=JSON.parse(localStorage.getItem("zhi-plan"))||[]}catch(e){}
+P.forEach((t,i)=>{const l=document.createElement("li");l.innerHTML=`<label><input type="checkbox"><b>${i+1}-күн</b><span>${t}</span></label>`;const c=l.querySelector("input");c.checked=!!pd[i];c.onchange=()=>{pd[i]=c.checked;try{localStorage.setItem("zhi-plan",JSON.stringify(pd))}catch(e){}pn()};$("#plan").append(l)});
+function pn(){const n=P.filter((_,i)=>pd[i]).length;$("#planN").textContent=n===7?"7 күн толық орындалды":`Орындалғаны: ${n} / 7`}pn();
+function decl(){const d=$("#dDate").value.split("-").reverse().join(".");$("#dOut").textContent=`Осы жұмысты дайындау барысында мен ${$("#dTool").value.trim()||"[құрал атауы]"} құралын${d?" ("+d+")":""} қолдандым. Мақсаты: ${$("#dFor").value}. Нәтижені тексеру үшін ${$("#dChk").value}. Жұмыстың мазмұны мен қорытындысына өзім жауап беремін.`}
+document.querySelectorAll(".gen input,.gen select").forEach(x=>x.oninput=decl);decl();wireCopy($("#dCopy"),()=>$("#dOut").textContent,"Мәлімдемені көшіру");
+const nl=[...document.querySelectorAll(".bar0 a")];
+if("IntersectionObserver"in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>{const on=a.hash==="#"+e.target.id;on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current");if(on)a.closest("nav").scrollTo({left:a.offsetLeft-60})})}),{rootMargin:"-30% 0px -65%"});nl.forEach(a=>io.observe($(a.hash)))}
+const D=[["ЖИ-сіз","Дағды толық өзіңізде қалады. Емтихан алдында және практикалық дағдыда ең дұрыс таңдау. Бірақ түсінбей қалған жерде уақыт көп кетуі мүмкін."],
+["Тәлімгер ретінде","Ұсынылатын мөлшер. ЖИ сұрақ қояды, бағыт береді, қатеңізді көрсетеді. Шешімді сіз табасыз, сондықтан білім есте қалады."],
+["Серіктес ретінде","Жобаны бірге жасайсыз. Идея, құрылым, тіл түзету үшін қолайлы. Әр фактіні тексеру және ЖИ қолданғаныңызды көрсету міндетті."],
+["Орындаушы ретінде","Мәтінді ЖИ жазады, сіз тек түзетесіз. Күнделікті қағаз жұмысына жарауы мүмкін, ал оқу тапсырмасында білім аз қалады."],
+["Артық мөлшер","Тапсырма бітеді, бірақ сіз үйренбейсіз. Қатені байқау қиындайды, академиялық адалдық бұзылады. Болашақ дәрігер үшін бұл науқас қауіпсіздігіне қатысты мәселе."]];
+function dose(){const v=+$("#rng").value;$("#cap").style.width=v*25+"%";$("#doseT").textContent=D[v][0];$("#doseTxt").textContent=D[v][1];$("#rng").setAttribute("aria-valuetext",D[v][0])}
+$("#rng").oninput=dose;dose();
+const C={p:[[48,"+48%"],[127,"+127%"],"Жаттығу кезінде екі топ та алға шықты. ЖИ-тәлімгер айқын жеңді."],e:[[-17,"−17%"],[0,"0-ге жуық"],"ЖИ алып қойылғанда кәдімгі чатқа сүйенгендер нашар тапсырды. Дайын жауап бермейтін тәлімгер бұл зиянды негізінен жойды."]};
+function chart(k){[1,2].forEach(n=>{const[v,t]=C[k][n-1],e=$("#b"+n),i=e.firstElementChild,w=Math.abs(v)*.6;e.classList.toggle("neg",v<0);i.style.width=w+"%";i.style.left=v<0?-w+"%":"0";const b=e.lastElementChild;b.textContent=t;b.style.left=`calc(${Math.max(v,0)*.6}% + 12px)`});$("#ctext").textContent=C[k][2]}
+document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{press("[data-c]",b);chart(b.dataset.c)});chart("p");
+</script>
+</body></html>
